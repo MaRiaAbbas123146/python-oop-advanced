@@ -2,7 +2,7 @@
 #add_argument() → Tell Python what arguments to expect.
 #parse_args() → Receive and organize arguments.
 #args.name → Access a particular argument.
-
+#for optional arguments aDD -- in front of argument name
 
 # Import argparse module
 import argparse
